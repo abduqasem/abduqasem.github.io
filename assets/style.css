@@ -32,6 +32,7 @@ p+h3{margin-top:1.75rem}
 .role{font-size:1.25rem;line-height:1.45;color:var(--soft);margin-bottom:1.5rem}
 .links{display:flex;flex-wrap:wrap;gap:.25rem 1.6rem;list-style:none;padding:0;margin:1.5rem 0 0}
 .status{display:inline-block;background:var(--solid);color:#fff;font-weight:600;font-size:1.05rem;line-height:1.4;padding:.45rem .9rem;border-radius:4px;margin-bottom:1.25rem}
+.nw{white-space:nowrap}
 .lead{font-size:1.2rem}
 .btns{display:flex;flex-wrap:wrap;gap:.5rem;align-items:flex-start}
 .btn{display:inline-block;font:600 1rem/1.4 var(--sans);color:var(--link);background:var(--bg);border:1px solid currentColor;border-radius:4px;padding:.3rem .75rem;text-decoration:none;cursor:pointer}
@@ -54,9 +55,7 @@ pre{background:var(--card);border:1px solid var(--line);border-radius:4px;paddin
 .filters button{font:600 1rem/1.4 var(--sans);color:var(--link);background:var(--bg);border:1px solid var(--line);border-radius:2rem;padding:.35rem 1rem;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--solid);border-color:var(--solid);color:#fff}
 .theme{font:400 1rem/1.4 var(--sans);color:var(--soft);background:none;border:0;padding:.3rem 0;cursor:pointer}.theme:hover{color:var(--accent)}
-.slot{margin:0 0 .75rem}.slot img{max-width:100%;height:auto}.slot.todo{border:2px dashed;padding:1.5rem;text-align:center}
-.todo{color:#b3261e}:root[data-theme=dark] .todo{color:#ff9d94}html:not(.show-todo) .todo{display:none}
-.status .todo,:root[data-theme=dark] .status .todo{color:#ffd479}
+.slot{margin:0 0 .75rem}.slot img{max-width:100%;height:auto}
 .slim>div{margin-bottom:.5rem}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .pubs{list-style:none;padding:0;margin:0}

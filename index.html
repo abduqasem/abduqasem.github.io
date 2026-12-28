@@ -30,7 +30,7 @@
 <main id="main" class="wrap">
 <div class="intro">
 <div>
-<p class="status">Seeking a tenure-track Assistant Professor position in systems and cybersecurity<span class="todo">, TODO: target hiring cycle</span></p>
+<p class="status">Seeking a tenure-track Assistant Professor position in systems and cybersecurity <span class="nw">(Fall 2027 start)</span></p>
 <h1>Abdullah Qasem</h1>
 <p class="role">Postdoctoral Fellow, Security Research Centre<br>Concordia University, Montréal</p>
 <p class="lead">I analyze closed-source binaries and host provenance to find exploitable bugs and trace real attacks, and I study how AI agents can help triage both. The goal is to help defenders decide what to fix and what to investigate first when they can see only part of the system.</p>
@@ -58,9 +58,9 @@
 <section>
 <h2>Research agenda</h2>
 <div class="themes">
-<div class="card"><h3>Binary and firmware security</h3><dl><dt>Problem</dt><dd>Tools report more flaws in closed-source firmware than people can review, and many are false alarms.</dd><dt>Methods</dt><dd>Taint analysis, symbolic execution, directed fuzzing, and neural code similarity.</dd><dt>Funding direction</dt><dd>NSERC Discovery, for the core methods.<span class="todo"> TODO: confirm program and theme</span></dd></dl></div>
-<div class="card"><h3>Provenance-based intrusion detection</h3><dl><dt>Problem</dt><dd>A detector can flag dozens of entities when only one of them is malicious.</dd><dt>Methods</dt><dd>Provenance graphs, graph learning, and tests on held-out days and attack families.</dd><dt>Funding direction</dt><dd>NSERC Discovery, for the core methods.<span class="todo"> TODO: confirm program and theme</span></dd></dl></div>
-<div class="card"><h3>Adversary behaviour and SOC automation</h3><dl><dt>Problem</dt><dd>Analysts receive recommendations without an easy way to check the evidence.</dd><dt>Methods</dt><dd>MITRE ATT&amp;CK mapping, AI agents, and evidence-linked incident timelines.</dd><dt>Funding direction</dt><dd>NSERC Alliance and Mitacs, with industry partners.<span class="todo"> TODO: confirm program and partners</span></dd></dl></div>
+<div class="card"><h3>Binary and firmware security</h3><dl><dt>Problem</dt><dd>Tools report more flaws in closed-source firmware than people can review, and many are false alarms.</dd><dt>Methods</dt><dd>Taint analysis, symbolic execution, directed fuzzing, and neural code similarity.</dd><dt>Funding direction</dt><dd>NSERC Discovery, advancing multi-architecture firmware vulnerability analysis and alert validation.</dd></dl></div>
+<div class="card"><h3>Provenance-based intrusion detection</h3><dl><dt>Problem</dt><dd>A detector can flag dozens of entities when only one of them is malicious.</dd><dt>Methods</dt><dd>Provenance graphs, graph learning, and tests on held-out days and attack families.</dd><dt>Funding direction</dt><dd>NSERC Discovery, advancing low-noise, verifiable provenance graph detection.</dd></dl></div>
+<div class="card"><h3>Adversary behaviour and SOC automation</h3><dl><dt>Problem</dt><dd>Analysts receive recommendations without an easy way to check the evidence.</dd><dt>Methods</dt><dd>MITRE ATT&amp;CK mapping, AI agents, and evidence-linked incident timelines.</dd><dt>Funding direction</dt><dd>NSERC Alliance and Mitacs, co-designed with critical-infrastructure and security partners.</dd></dl></div>
 </div>
 <p class="more"><a href="research.html">Read the full research agenda</a> or see <a href="research.html#join">what graduate students will learn</a>.</p>
 </section>
@@ -70,9 +70,8 @@
 <li><div class="venue">ACM CCS 2024</div><div><h3>OctopusTaint: Advanced Data Flow Analysis for Detecting Taint-Based Vulnerabilities in IoT/IIoT Firmware</h3>
 <p><strong>Abdullah Qasem</strong>, Mourad Debbabi, Andrei Soeanu</p><p class="meta">ACM SIGSAC Conference on Computer and Communications Security, pp. 2355–2369.</p>
 <p class="takeaway">Finds taint-style flaws in firmware web interfaces and filters false alarms by checking how input is sanitized. It recovered 142 previously reported vulnerabilities.</p>
-<!-- TODO: replace with <figure class="slot"><img src="assets/FILE.svg" alt="..."></figure> -->
-<div class="slot todo">Architecture diagram (TODO SVG/PNG)</div>
-<div class="btns"><a class="btn" href="https://doi.org/10.1145/3658644.3690307">DOI<span class="vh"> 10.1145/3658644.3690307</span></a><span class="btn todo">PDF (TODO)</span><span class="btn todo">Artifact (TODO)</span><details><summary class="btn">BibTeX</summary><pre>@inproceedings{qasem2024octopustaint,
+<!-- Optional diagram: <figure class="slot"><img src="assets/FILE.svg" alt="DESCRIPTION"></figure> -->
+<div class="btns"><a class="btn" href="https://doi.org/10.1145/3658644.3690307">DOI<span class="vh"> 10.1145/3658644.3690307</span></a><!-- Optional PDF: <a class="btn" href="assets/FILE.pdf">PDF</a> --><!-- Optional artifact: <a class="btn" href="URL">Artifact</a> --><details><summary class="btn">BibTeX</summary><pre>@inproceedings{qasem2024octopustaint,
   title     = {{OctopusTaint}: Advanced Data Flow Analysis for Detecting Taint-Based Vulnerabilities in {IoT/IIoT} Firmware},
   author    = {Qasem, Abdullah and Debbabi, Mourad and Soeanu, Andrei},
   booktitle = {Proceedings of the 2024 ACM SIGSAC Conference on Computer and Communications Security},
@@ -84,9 +83,8 @@
 <li><div class="venue">AsiaCCS 2023</div><div><h3>Binary Function Clone Search in the Presence of Code Obfuscation and Optimization over Multi-CPU Architectures</h3>
 <p><strong>Abdullah Qasem</strong>, Mourad Debbabi, Bernard Lebel, Marthe Kassouf</p><p class="meta">ACM Asia Conference on Computer and Communications Security, pp. 443–456.</p>
 <p class="takeaway">Finds the same function in different binaries even when the processor, compiler settings, or obfuscation change.</p>
-<!-- TODO: replace with <figure class="slot"><img src="assets/FILE.svg" alt="..."></figure> -->
-<div class="slot todo">Architecture diagram (TODO SVG/PNG)</div>
-<div class="btns"><a class="btn" href="https://doi.org/10.1145/3579856.3582818">DOI<span class="vh"> 10.1145/3579856.3582818</span></a><span class="btn todo">PDF (TODO)</span><span class="btn todo">Artifact (TODO)</span><details><summary class="btn">BibTeX</summary><pre>@inproceedings{qasem2023binary,
+<!-- Optional diagram: <figure class="slot"><img src="assets/FILE.svg" alt="DESCRIPTION"></figure> -->
+<div class="btns"><a class="btn" href="https://doi.org/10.1145/3579856.3582818">DOI<span class="vh"> 10.1145/3579856.3582818</span></a><!-- Optional PDF: <a class="btn" href="assets/FILE.pdf">PDF</a> --><!-- Optional artifact: <a class="btn" href="URL">Artifact</a> --><details><summary class="btn">BibTeX</summary><pre>@inproceedings{qasem2023binary,
   title     = {Binary Function Clone Search in the Presence of Code Obfuscation and Optimization over Multi-{CPU} Architectures},
   author    = {Qasem, Abdullah and Debbabi, Mourad and Lebel, Bernard and Kassouf, Marthe},
   booktitle = {Proceedings of the ACM Asia Conference on Computer and Communications Security},
@@ -99,9 +97,8 @@
 <p><a class="badge" href="https://scholar.google.com/citations?user=BZ0SpCMAAAAJ&amp;hl=en">Field survey, 120+ citations</a></p>
 <p><strong>Abdullah Qasem</strong>, Paria Shirani, Mourad Debbabi, Lingyu Wang, Bernard Lebel, Basile L. Agba</p><p class="meta">ACM Computing Surveys, 54(2), pp. 1–42.</p>
 <p class="takeaway">Maps the field of firmware vulnerability detection into static, dynamic, and symbolic approaches.</p>
-<!-- TODO: replace with <figure class="slot"><img src="assets/FILE.svg" alt="..."></figure> -->
-<div class="slot todo">Architecture diagram (TODO SVG/PNG)</div>
-<div class="btns"><a class="btn" href="https://doi.org/10.1145/3432893">DOI<span class="vh"> 10.1145/3432893</span></a><span class="btn todo">PDF (TODO)</span><span class="btn todo">Artifact (TODO)</span><details><summary class="btn">BibTeX</summary><pre>@article{qasem2021automatic,
+<!-- Optional diagram: <figure class="slot"><img src="assets/FILE.svg" alt="DESCRIPTION"></figure> -->
+<div class="btns"><a class="btn" href="https://doi.org/10.1145/3432893">DOI<span class="vh"> 10.1145/3432893</span></a><!-- Optional PDF: <a class="btn" href="assets/FILE.pdf">PDF</a> --><details><summary class="btn">BibTeX</summary><pre>@article{qasem2021automatic,
   title   = {Automatic Vulnerability Detection in Embedded Devices and Firmware: Survey and Layered Taxonomies},
   author  = {Qasem, Abdullah and Shirani, Paria and Debbabi, Mourad and Wang, Lingyu and Lebel, Bernard and Agba, Basile L.},
   journal = {ACM Computing Surveys},
@@ -114,9 +111,8 @@
 <li><div class="venue">PoPETs 2019</div><div><h3>Finding a Needle in a Haystack: The Traffic Analysis Version</h3>
 <p><strong>Abdullah Qasem</strong>, Sami Zhioua, Karima Makhlouf</p><p class="meta">Proceedings on Privacy Enhancing Technologies, 2019(2), pp. 270–290.</p>
 <p class="takeaway">Matches encrypted traffic using compact similarity digests. It works well for VPN and malware traffic, and less well for Tor.</p>
-<!-- TODO: replace with <figure class="slot"><img src="assets/FILE.svg" alt="..."></figure> -->
-<div class="slot todo">Architecture diagram (TODO SVG/PNG)</div>
-<div class="btns"><a class="btn" href="https://doi.org/10.2478/popets-2019-0030">DOI<span class="vh"> 10.2478/popets-2019-0030</span></a><a class="btn" href="https://petsymposium.org/popets/2019/popets-2019-0030.pdf">PDF</a><span class="btn todo">Artifact (TODO)</span><details><summary class="btn">BibTeX</summary><pre>@article{qasem2019finding,
+<!-- Optional diagram: <figure class="slot"><img src="assets/FILE.svg" alt="DESCRIPTION"></figure> -->
+<div class="btns"><a class="btn" href="https://doi.org/10.2478/popets-2019-0030">DOI<span class="vh"> 10.2478/popets-2019-0030</span></a><a class="btn" href="https://petsymposium.org/popets/2019/popets-2019-0030.pdf">PDF</a><!-- Optional artifact: <a class="btn" href="URL">Artifact</a> --><details><summary class="btn">BibTeX</summary><pre>@article{qasem2019finding,
   title   = {Finding a Needle in a Haystack: The Traffic Analysis Version},
   author  = {Qasem, Abdullah and Zhioua, Sami and Makhlouf, Karima},
   journal = {Proceedings on Privacy Enhancing Technologies},
@@ -127,7 +123,7 @@
   doi     = {10.2478/popets-2019-0030}
 }</pre><button type="button" class="btn copy" hidden>Copy BibTeX</button></details></div></div></li>
 </ul>
-<p class="more"><a href="publications.html#all">All seven publications</a></p>
+<p class="more"><a href="publications.html#all">All publications</a></p>
 </section>
 <section>
 <h2>News</h2>

@@ -1,9 +1,8 @@
-// Theme (light by default), publication filters, BibTeX copy, and ?todo review mode.
+// Theme (light by default), publication filters, and BibTeX copy.
 (function () {
   var root = document.documentElement, store;
   try { store = window.localStorage; store.getItem('theme'); } catch (e) { store = null; }
   if (store && store.getItem('theme') === 'dark') root.dataset.theme = 'dark';
-  if (new URLSearchParams(location.search).has('todo')) root.classList.add('show-todo');
 
   document.addEventListener('DOMContentLoaded', function () {
     var toggle = document.createElement('button');

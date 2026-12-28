@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Abdullah Qasem</title>
+<meta name="description" content="Current research and future plans of Abdullah Qasem: vulnerability detection and validation for binaries and firmware, and provenance-based intrusion detection.">
+<link rel="canonical" href="https://abduqasem.github.io/AbdullahQasem/research.html">
+<meta property="og:title" content="Research | Abdullah Qasem">
+<meta property="og:description" content="Current research and future plans of Abdullah Qasem: vulnerability detection and validation for binaries and firmware, and provenance-based intrusion detection.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abduqasem.github.io/AbdullahQasem/research.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Abdullah Qasem</a>
+<nav aria-label="Main">
+<a href="index.html">Home</a>
+<a href="research.html" aria-current="page">Research</a>
+<a href="publications.html">Publications</a>
+<a href="teaching.html">Teaching &amp; Mentoring</a>
+<a href="cv.html">CV</a>
+</nav>
+</div></header>
+<main id="main" class="wrap">
+<h1>Research</h1>
+<p class="role">I help defenders decide which vulnerabilities to fix and which alerts to investigate when source code or telemetry is incomplete.</p>
+<section>
+<h2>Current research</h2>
+<h3>Validating vulnerability reports</h3>
+<p>Static analysis tools report many alerts, and reviewing them by hand is slow. I combine agentic AI, static analysis, symbolic execution, and runtime analysis to assess whether a reported flaw in a binary or firmware image is reachable and has a security impact.</p>
+<h3>Detecting and investigating intrusions</h3>
+<p>Provenance graphs record how processes, files, and network connections interact. I use them to identify malicious activity and to recognize adversary tactics, techniques, and procedures from MITRE ATT&amp;CK. I also study how AI agents can use flagged activity and its surrounding context to help reconstruct incident timelines.</p>
+<h3>Automating security operations</h3>
+<p>I examine which security operations centre tasks can sensibly be automated across information technology (IT) and operational technology (OT) environments, and where industrial control systems impose different requirements.</p>
+</section>
+<section>
+<h2>Future research</h2>
+<p>I plan to build a research program that joins established analysis methods with AI agents. The agents gather evidence and prioritize findings, and analysts can check the evidence behind each conclusion.</p>
+<h3>Scalable vulnerability detection and validation</h3>
+<p>Vulnerability reports now come from conventional tools, language models, and AI agents, faster than people can review them. I will study how to allocate analysis effort so that more findings are assessed accurately within a fixed time and budget.</p>
+<p>In this framework, program analysis supplies the evidence and open-source models help interpret and prioritize reports. Commercial models are used only where further analysis could change the verdict. The framework will record the evidence for each decision and defer judgment when that evidence is insufficient.</p>
+<h3>Intrusion detection that points to the cause</h3>
+<p>A detector that flags a large group of activity can be correct and still leave an analyst with dozens of items to inspect. I aim to pinpoint the individual malicious processes, files, and network flows, learning from benign activity without relying on labelled attacks.</p>
+<p>I will test generalization by holding out entire days, datasets, and attack families. Detected items will then anchor incident timelines in which every claim links to supporting events.</p>
+<h3>Response in IT and OT environments</h3>
+<p>Over the longer term, I will use these methods to study response recommendations in IT and OT testbeds, ideally with infrastructure operators, embedded-system vendors, and security operations teams.</p>
+</section>
+<section>
+<h2>Past contributions</h2>
+<dl class="rows">
+<div><dt>Firmware</dt><dd><strong><a href="https://doi.org/10.1145/3658644.3690307">OctopusTaint</a></strong> (ACM CCS 2024)<p>Static taint analysis for IoT and industrial IoT firmware. It inspects input sanitization and filters results to reduce false positives, and it identified 142 previously reported vulnerabilities as well as potential new ones.</p></dd></div>
+<div><dt>Binary similarity</dt><dd><strong><a href="https://doi.org/10.1145/3579856.3582818">BinFinder</a></strong> (ACM AsiaCCS 2023)<p>A Siamese neural network that finds matching binary functions across CPU architectures, despite compiler optimization and code obfuscation.</p></dd></div>
+<div><dt>Fuzzing</dt><dd><strong><a href="https://doi.org/10.1007/978-3-031-64171-8_5">DRIFT</a></strong> (DIMVA 2024)<p>A toolkit that brings directed greybox fuzzing of binaries to the modular LibAFL framework.</p></dd></div>
+<div><dt>Survey</dt><dd><strong><a href="https://doi.org/10.1145/3432893">Vulnerability detection in embedded devices</a></strong> (ACM Computing Surveys 2021)<p>A layered taxonomy of static, dynamic, and symbolic approaches.</p></dd></div>
+<div><dt>Network traffic</dt><dd><strong><a href="https://doi.org/10.2478/popets-2019-0030">Traffic fingerprinting</a></strong> (PoPETs 2019) and <strong><a href="https://doi.org/10.1007/978-3-031-94455-0_5">IoT device identification</a></strong> (SecureComm 2024)<p>Passive analysis of encrypted traffic using similarity digests, and few-shot learning that classifies devices from limited training data.</p></dd></div>
+</dl>
+<p>As a graduate researcher I also contributed to the NSERC/Hydro-Québec/Thales Industrial Research Chair in Smart Grid Security.</p>
+</section>
+<section>
+<h2>Disclosed vulnerabilities</h2>
+<p><strong>CVE-2026-107918</strong> (LAN Setup) and <strong>CVE-2026-107917</strong> (PPPoE Setup) are input-validation flaws in NETGEAR R7300DST router software, identified in a controlled simulation. NETGEAR rates both as medium severity and acknowledges the Security Research Center at Concordia University in its <a href="https://kb.netgear.com/000070958/October-2026-NETGEAR-Security-Advisory">October 2026 advisory</a>. The router is no longer supported and will not receive a fix.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>Abdullah Qasem, Concordia University, Montréal</span><span>Last updated December 2026</span></div></footer>
+</body>
+</html>

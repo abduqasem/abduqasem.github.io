@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ph.D. Thesis | Abdullah Qasem</title>
+<meta name="description" content="Summary of the 2025 Ph.D. thesis of Abdullah Qasem on finding vulnerabilities in closed-source binaries and IoT firmware.">
+<link rel="canonical" href="https://abduqasem.github.io/thesis.html">
+<meta property="og:title" content="Ph.D. Thesis | Abdullah Qasem">
+<meta property="og:description" content="Summary of the 2025 Ph.D. thesis of Abdullah Qasem on finding vulnerabilities in closed-source binaries and IoT firmware.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abduqasem.github.io/thesis.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Abdullah Qasem</a>
+<nav aria-label="Main">
+<a href="index.html">Home</a>
+<a href="research.html">Research</a>
+<a href="publications.html" aria-current="true">Publications</a>
+<a href="teaching.html">Teaching &amp; Mentoring</a>
+<a href="cv.html">CV</a>
+</nav>
+</div></header>
+<main id="main" class="wrap">
+<h1>Vulnerabilities Identification in Closed-Source Binary Files and IoT Firmware</h1>
+<p class="role">Ph.D. thesis, Information and Systems Engineering<br>Concordia University, 2025. Supervisor: Mourad Debbabi</p>
+<div class="impact">
+<h2>Access</h2>
+<p>The full text is restricted until <strong>10 December 2027</strong>. The <a href="https://spectrum.library.concordia.ca/id/eprint/996573/">Concordia library record</a> is public, and the published papers are linked below.</p>
+<p><a class="btn solid" href="mailto:abdullahm.qasem@concordia.ca?subject=Ph.D.%20thesis%20request">Request the thesis by email</a></p>
+</div>
+<section>
+<h2>Abstract</h2>
+<p>Compiled programs and the firmware of IoT and industrial devices must often be checked for vulnerabilities without source code. That analysis has to cope with code that changes between compilers and processors, with large numbers of programs, and with false alarms.</p>
+<p>This thesis addresses those problems in three connected steps: recognizing known code in new binaries, discovering vulnerabilities in firmware at scale, and validating the resulting alerts. Together they form a method for firmware security analysis that is more reliable and asks less of the analyst.</p>
+</section>
+<section>
+<h2>Overview</h2>
+<p class="todo">TODO: replace these three parts with the official chapter titles and numbers.</p>
+<dl class="rows">
+<div><dt>Code similarity</dt><dd><strong>Finding the same function in different binaries</strong><p>BinFinder uses a neural model to match functions despite compiler optimization, obfuscation, and different processor architectures.</p><p>Published as <a href="https://doi.org/10.1145/3579856.3582818">Binary Function Clone Search</a>, ACM AsiaCCS 2023.</p></dd></div>
+<div><dt>Discovery</dt><dd><strong>Detecting taint-based vulnerabilities in firmware</strong><p>OctopusTaint combines data flow analysis, backtracking, and checks on input sanitization to find flaws with fewer false positives.</p><p>Published as <a href="https://doi.org/10.1145/3658644.3690307">OctopusTaint</a>, ACM CCS 2024.</p></dd></div>
+<div><dt>Validation</dt><dd><strong>Separating real vulnerabilities from false alarms</strong><p>The final part joins static taint analysis with symbolic execution to check whether a reported flaw is exploitable. This work is not yet published.</p></dd></div>
+</dl>
+<p>For background on the field, see my <a href="https://doi.org/10.1145/3432893">survey in ACM Computing Surveys</a> (2021).</p>
+</section>
+<p class="more"><a href="publications.html">Back to publications</a></p>
+</main>
+<footer><div class="wrap"><span>Abdullah Qasem, Concordia University, Montréal</span><span>Last updated December 2026</span></div></footer>
+</body>
+</html>

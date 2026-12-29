@@ -38,39 +38,6 @@
 <p>I work on both sides of this problem. To find vulnerabilities, I combine static analysis, symbolic execution, fuzzing, and machine learning, then assess whether a reported flaw can be reached and would have a security impact. To detect intrusions, I analyze network traffic and provenance graphs, which record how activity on a system is connected, to pinpoint what is malicious and help reconstruct what happened.</p>
 <p>My recent work studies how AI agents can use these established methods to gather evidence and prioritize findings, while leaving analysts able to verify each conclusion. This research has appeared at ACM CCS, AsiaCCS, PoPETs, and DIMVA and in ACM Computing Surveys, and has contributed to the disclosure of two router vulnerabilities.</p>
 <section>
-<h2>Current research</h2>
-<h3>Validating vulnerability reports</h3>
-<p>Static analysis tools report many alerts, and reviewing them by hand is slow. I combine agentic AI, static analysis, symbolic execution, and runtime analysis to assess whether a reported flaw in a binary or firmware image is reachable and has a security impact.</p>
-<h3>Detecting and investigating intrusions</h3>
-<p>Provenance graphs record how processes, files, and network connections interact. I use them to identify malicious activity and to recognize adversary tactics, techniques, and procedures from MITRE ATT&amp;CK. I also study how AI agents can use flagged activity and its surrounding context to help reconstruct incident timelines.</p>
-<h3>Automating security operations</h3>
-<p>I examine which security operations centre tasks can sensibly be automated across information technology (IT) and operational technology (OT) environments, and where industrial control systems impose different requirements.</p>
-</section>
-<section>
-<h2>Future research</h2>
-<p>I plan to build a research program that joins established analysis methods with AI agents. The agents gather evidence and prioritize findings, and analysts can check the evidence behind each conclusion.</p>
-<h3>Scalable vulnerability detection and validation</h3>
-<p>Vulnerability reports now come from conventional tools, language models, and AI agents, faster than people can review them. I will study how to allocate analysis effort so that more findings are assessed accurately within a fixed time and budget.</p>
-<p>In this framework, program analysis supplies the evidence and open-source models help interpret and prioritize reports. Commercial models are used only where further analysis could change the verdict. The framework will record the evidence for each decision and defer judgment when that evidence is insufficient.</p>
-<h3>Intrusion detection that points to the cause</h3>
-<p>A detector that flags a large group of activity can be correct and still leave an analyst with dozens of items to inspect. I aim to pinpoint the individual malicious processes, files, and network flows, learning from benign activity without relying on labelled attacks.</p>
-<p>I will test generalization by holding out entire days, datasets, and attack families. Detected items will then anchor incident timelines in which every claim links to supporting events.</p>
-<h3>Response in IT and OT environments</h3>
-<p>Over the longer term, I will use these methods to study response recommendations in IT and OT testbeds, ideally with infrastructure operators, embedded-system vendors, and security operations teams.</p>
-</section>
-<section id="join">
-<h2>For prospective graduate students</h2>
-<p>I am seeking a faculty position and plan to recruit graduate students once I start. Students who join my group will learn to:</p>
-<ul class="plain">
-<li><strong>Lift binaries</strong> into a representation that can be analyzed across processor architectures.</li>
-<li><strong>Apply taint analysis</strong> to follow untrusted input through firmware and judge whether a flaw is real.</li>
-<li><strong>Build provenance graphs</strong> from system events and use them to investigate an attack.</li>
-<li><strong>Produce reproducible artifacts</strong> so that others can check and extend the results.</li>
-</ul>
-<p class="more">New students start by reproducing an existing result, then develop a question of their own. To get in touch, send your CV, transcript, and a short paragraph about a security problem you would like to work on.</p>
-<p><a class="btn" href="mailto:abdullahqasem87@gmail.com?subject=Prospective%20graduate%20student">Email me about graduate research</a></p>
-</section>
-<section>
 <h2>Past contributions</h2>
 <dl class="rows">
 <div><dt>Firmware</dt><dd><strong><a href="https://doi.org/10.1145/3658644.3690307">OctopusTaint</a></strong> (ACM CCS 2024)<p>Static taint analysis for IoT and industrial IoT firmware. It inspects input sanitization and filters results to reduce false positives, and it identified 142 previously reported vulnerabilities as well as potential new ones.</p></dd></div>
